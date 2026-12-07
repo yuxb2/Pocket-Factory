@@ -6,6 +6,16 @@ Think a production line in 3D before you build it. No install, no server: open t
 
 **[▶ Open the live demo](https://yuxb2.github.io/pocket-factory/)** — a fictional e-bike packing line. Invented factory, invented dimensions.
 
+## The idea
+
+![From a floor plan to a decision in one meeting: 2D plan, 3D model, option tested live](docs/concept.png)
+
+The same fictional line, as a classic 2D plan and in Pocket Factory:
+
+| 2D plan | 3D model |
+|---|---|
+| ![2D plan of the demo line](docs/plan2d.png) | ![The same line in 3D, seen from above](docs/top3d.png) |
+
 ## Why
 
 Laying out a production line is mostly a discussion about space: where does this rack go, can the stacker turn here, does the pallet fit, where do products cross each other. On a 2D plan, each person imagines something different and the meeting goes in circles.
@@ -19,6 +29,8 @@ This tool puts the line in 3D with its real dimensions, so the constraints becom
 ![Product and material flows drawn on the 3D model](docs/flow.png)
 
 **Manoeuvre mode.** Drive the stacker, pick up a pallet, try to turn. Here the turning circle is red: with the third buffer row, the stacker cannot rotate in front of station P1.
+
+![The stacker picks up a pallet of bikes and drives it down the aisle](docs/stacker.gif)
 
 ![Stacker carrying a pallet of bikes, turning circle in red](docs/mani.png)
 
