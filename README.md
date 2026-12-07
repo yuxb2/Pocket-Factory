@@ -4,7 +4,7 @@ Think a production line in 3D before you build it. No install, no server: open t
 
 ![Overview of the demo line](docs/hero.png)
 
-**[▶ Open the live demo](https://yuxb2.github.io/pocket-factory/)** — a fictional e-bike packing line. Invented factory, invented dimensions.
+**[▶ Open the live demo](https://yuxb2.github.io/Pocket-Factory/)** — a fictional e-bike packing line. Invented factory, invented dimensions.
 
 ## The idea
 
