@@ -93,6 +93,7 @@ The engine only knows objects with dimensions on a floor. The same file format w
 | `demo/scene.json` | The demo scene (source) |
 | `demo/site-objects.js` | Objects specific to the demo (e-bike, pallet of boxed bikes, rolls of bubble wrap and kraft paper, stacks of empty pallets) |
 | `tools/build.ps1` | Assembles engine + scene into one file, or updates the engine of an existing viewer (Windows PowerShell 5.1) |
+| `docs/` | Images used in this README |
 
 Code comments and identifiers are a mix of French, Spanish and English: the tool grew on a shop floor in Spain. The interface is available in English, French and Spanish (`meta.lang` in the scene).
 
